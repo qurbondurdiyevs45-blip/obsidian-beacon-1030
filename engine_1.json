@@ -1,0 +1,15 @@
+{
+  "name": "obsidian-beacon-1030",
+  "version": "0.1.0",
+  "generator": "PushForge Engine",
+  "capabilities": [
+    "ideate",
+    "compose",
+    "commit"
+  ],
+  "manifest": {
+    "entry": "src/index.ts",
+    "seed": 3716,
+    "createdAt": "2026-07-16T06:25:42.257Z"
+  }
+}
